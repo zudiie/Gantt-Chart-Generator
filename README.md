@@ -104,3 +104,9 @@ Circular dependency detected: Task_B (2) -> Task_A (1)
 ## How Critical Path Works
 
 Recursively explores all dependency chains from a starting task, tracking the current path length. When a longer path is found it replaces the stored best path. Backtracks after each branch so all possible paths are explored. The longest chain found is the critical path.
+
+---
+
+## Authors
+
+King Mbachu and Sebastians Zudie
